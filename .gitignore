@@ -155,3 +155,24 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# n8n local data
+n8n_data/
+.n8n/
+
+# Credentials
+credentials/
+secrets/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
